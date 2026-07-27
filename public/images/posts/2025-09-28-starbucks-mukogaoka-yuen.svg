@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfeaf2"/>
+      <stop offset="1" stop-color="#f5f2e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky6)"/>
+  <circle cx="1040" cy="110" r="55" fill="#f7c65a"/>
+  <!-- building block -->
+  <rect x="150" y="120" width="900" height="440" fill="#e7e1d3"/>
+  <rect x="150" y="120" width="900" height="60" fill="#cfc6ae"/>
+  <!-- upper floor windows -->
+  <g fill="#a8c9cf">
+    <rect x="200" y="220" width="90" height="120" rx="4"/>
+    <rect x="320" y="220" width="90" height="120" rx="4"/>
+    <rect x="440" y="220" width="90" height="120" rx="4"/>
+    <rect x="670" y="220" width="90" height="120" rx="4"/>
+    <rect x="790" y="220" width="90" height="120" rx="4"/>
+    <rect x="910" y="220" width="90" height="120" rx="4"/>
+  </g>
+  <!-- ground floor glass storefront -->
+  <rect x="200" y="400" width="800" height="160" fill="#bcdbd6"/>
+  <rect x="200" y="400" width="800" height="160" fill="#ffffff" opacity="0.15"/>
+  <!-- awning -->
+  <path d="M180 400 L 1020 400 L 990 350 L 210 350 Z" fill="#3f7a5e"/>
+  <path d="M180 400 L 1020 400 L 1005 375 L 195 375 Z" fill="#4d8e6d"/>
+  <!-- door -->
+  <rect x="560" y="430" width="80" height="130" fill="#3f7a5e" opacity="0.35"/>
+  <!-- outdoor table and chairs -->
+  <g>
+    <ellipse cx="330" cy="600" rx="55" ry="13" fill="#c9a06a"/>
+    <rect x="322" y="565" width="6" height="35" fill="#c9a06a"/>
+    <rect x="340" y="565" width="6" height="35" fill="#c9a06a"/>
+    <circle cx="270" cy="595" r="18" fill="none" stroke="#8a6a45" stroke-width="6"/>
+    <circle cx="395" cy="595" r="18" fill="none" stroke="#8a6a45" stroke-width="6"/>
+  </g>
+  <!-- coffee cup -->
+  <g>
+    <path d="M330 550 h40 l-4 45 a16 16 0 0 1 -16 14 h-0 a16 16 0 0 1 -16 -14 Z" fill="#ffffff" stroke="#3f7a5e" stroke-width="3"/>
+    <rect x="326" y="546" width="48" height="8" rx="3" fill="#3f7a5e"/>
+  </g>
+  <!-- small trees -->
+  <g fill="#7fae6a">
+    <circle cx="140" cy="480" r="40"/>
+    <circle cx="1060" cy="480" r="45"/>
+  </g>
+  <rect x="130" y="480" width="14" height="80" fill="#6b4a30"/>
+  <rect x="1050" y="480" width="16" height="80" fill="#6b4a30"/>
+  <text x="40" y="640" fill="#4b3a2a" font-size="26" opacity="0.85">イメージ</text>
+  <text x="1160" y="640" fill="#4b3a2a" font-size="26" text-anchor="end" opacity="0.7">登戸タイムズ</text>
+</svg>
