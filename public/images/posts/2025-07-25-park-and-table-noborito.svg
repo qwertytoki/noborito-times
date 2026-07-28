@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+  <rect width="1200" height="675" fill="#2f3a2a"/>
+  <!-- storefront wall -->
+  <rect x="0" y="0" width="1200" height="470" fill="#f3ead9"/>
+  <!-- awning -->
+  <path d="M100 190 L 1100 190 L 1060 290 L 140 290 Z" fill="#3f6b4a"/>
+  <path d="M140 290 L 200 290 L 210 320 L 150 320 Z" fill="#f3ead9"/>
+  <path d="M210 290 L 270 290 L 280 320 L 220 320 Z" fill="#3f6b4a"/>
+  <path d="M280 290 L 340 290 L 350 320 L 290 320 Z" fill="#f3ead9"/>
+  <path d="M350 290 L 410 290 L 420 320 L 360 320 Z" fill="#3f6b4a"/>
+  <path d="M420 290 L 480 290 L 490 320 L 430 320 Z" fill="#f3ead9"/>
+  <path d="M490 290 L 550 290 L 560 320 L 500 320 Z" fill="#3f6b4a"/>
+  <path d="M560 290 L 620 290 L 630 320 L 570 320 Z" fill="#f3ead9"/>
+  <path d="M630 290 L 690 290 L 700 320 L 640 320 Z" fill="#3f6b4a"/>
+  <path d="M700 290 L 760 290 L 770 320 L 710 320 Z" fill="#f3ead9"/>
+  <path d="M770 290 L 830 290 L 840 320 L 780 320 Z" fill="#3f6b4a"/>
+  <path d="M840 290 L 900 290 L 910 320 L 850 320 Z" fill="#f3ead9"/>
+  <path d="M910 290 L 970 290 L 980 320 L 920 320 Z" fill="#3f6b4a"/>
+  <path d="M980 290 L 1040 290 L 1030 320 L 990 320 Z" fill="#f3ead9"/>
+  <!-- windows -->
+  <rect x="160" y="350" width="300" height="110" rx="10" fill="#c8926a"/>
+  <rect x="760" y="350" width="300" height="110" rx="10" fill="#c8926a"/>
+  <!-- door -->
+  <rect x="540" y="320" width="120" height="150" rx="6" fill="#5a3d28"/>
+  <circle cx="640" cy="400" r="6" fill="#f3ead9"/>
+  <!-- signboard -->
+  <rect x="440" y="90" width="320" height="80" rx="10" fill="#3f6b4a"/>
+  <text x="600" y="140" fill="#f3ead9" font-size="30" text-anchor="middle" font-weight="bold">Park&amp;Table</text>
+  <!-- picnic table with plate, wine glass, and small tree in front -->
+  <g>
+    <ellipse cx="900" cy="600" rx="90" ry="40" fill="#3a5a34"/>
+    <path d="M880 560 q 20 -70 40 0 q 20 -50 20 20" fill="#4d7a44"/>
+  </g>
+  <g>
+    <rect x="480" y="540" width="240" height="16" rx="4" fill="#8a5a34"/>
+    <rect x="500" y="556" width="14" height="60" fill="#6b4526"/>
+    <rect x="686" y="556" width="14" height="60" fill="#6b4526"/>
+    <ellipse cx="560" cy="530" rx="36" ry="10" fill="#f3ead9"/>
+    <ellipse cx="560" cy="526" rx="26" ry="7" fill="#c23b2e"/>
+    <path d="M650 495 L 656 530 L 644 530 Z" fill="#e8e2d5" opacity="0.85"/>
+    <path d="M644 530 L 656 530 L 650 545 Z" fill="#8a4a1e"/>
+  </g>
+  <!-- ground -->
+  <rect x="0" y="470" width="1200" height="205" fill="#3a4a34"/>
+  <text x="40" y="640" fill="#f3ead9" font-size="26" opacity="0.9">イメージ</text>
+  <text x="1160" y="640" fill="#f3ead9" font-size="26" text-anchor="end" opacity="0.7">登戸タイムズ</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+  <defs>
+    <linearGradient id="skyEco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6d6"/>
+      <stop offset="1" stop-color="#eef6ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#skyEco)"/>
+  <circle cx="1040" cy="120" r="60" fill="#fbd85d"/>
+  <!-- building (庁舎) -->
+  <rect x="430" y="220" width="340" height="290" fill="#e7e2d6"/>
+  <rect x="430" y="220" width="340" height="30" fill="#c9c2ac"/>
+  <g fill="#7d9bb0">
+    <rect x="460" y="270" width="50" height="60"/>
+    <rect x="530" y="270" width="50" height="60"/>
+    <rect x="600" y="270" width="50" height="60"/>
+    <rect x="670" y="270" width="50" height="60"/>
+    <rect x="460" y="360" width="50" height="60"/>
+    <rect x="530" y="360" width="50" height="60"/>
+    <rect x="600" y="360" width="50" height="60"/>
+    <rect x="670" y="360" width="50" height="60"/>
+  </g>
+  <rect x="570" y="450" width="90" height="60" fill="#5c7d95"/>
+  <!-- ground -->
+  <rect x="0" y="510" width="1200" height="165" fill="#dff0da"/>
+  <!-- trees -->
+  <g fill="#4f8f5c">
+    <ellipse cx="150" cy="440" rx="90" ry="80"/>
+    <ellipse cx="260" cy="470" rx="70" ry="60"/>
+    <ellipse cx="950" cy="440" rx="90" ry="80"/>
+    <ellipse cx="1060" cy="470" rx="70" ry="60"/>
+  </g>
+  <rect x="140" y="480" width="20" height="60" fill="#7a5a3a"/>
+  <rect x="940" y="480" width="20" height="60" fill="#7a5a3a"/>
+  <!-- tent stalls -->
+  <g>
+    <rect x="230" y="500" width="130" height="70" fill="#f2b134"/>
+    <path d="M220 500 L 370 500 L 355 460 L 235 460 Z" fill="#f7cd6a"/>
+    <rect x="830" y="500" width="130" height="70" fill="#5aa06c"/>
+    <path d="M820 500 L 970 500 L 955 460 L 835 460 Z" fill="#7cbf8b"/>
+  </g>
+  <!-- SDGs quiz sign -->
+  <rect x="500" y="530" width="200" height="50" rx="8" fill="#3d7a4f"/>
+  <text x="600" y="563" fill="#ffffff" font-size="24" text-anchor="middle">SDGsクイズラリー</text>
+  <!-- children silhouettes -->
+  <g fill="#2f2a22" opacity="0.85">
+    <circle cx="420" cy="580" r="15"/>
+    <rect x="407" y="595" width="26" height="50" rx="10"/>
+    <circle cx="470" cy="590" r="12"/>
+    <rect x="459" y="602" width="22" height="42" rx="9"/>
+    <circle cx="770" cy="585" r="14"/>
+    <rect x="757" y="599" width="26" height="48" rx="10"/>
+  </g>
+  <!-- recycle leaf icon -->
+  <g fill="#3d7a4f">
+    <ellipse cx="150" cy="150" rx="28" ry="18" transform="rotate(30 150 150)"/>
+    <ellipse cx="150" cy="150" rx="28" ry="18" transform="rotate(-30 150 150)"/>
+    <ellipse cx="150" cy="150" rx="28" ry="18" transform="rotate(90 150 150)"/>
+  </g>
+  <text x="40" y="640" fill="#3a4a3f" font-size="26" opacity="0.9">イメージ</text>
+  <text x="1160" y="640" fill="#3a4a3f" font-size="26" text-anchor="end" opacity="0.8">登戸タイムズ</text>
+</svg>
