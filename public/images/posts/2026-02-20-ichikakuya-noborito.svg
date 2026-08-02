@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">
+  <rect width="1200" height="675" fill="#2a1810"/>
+  <!-- back wall -->
+  <rect x="0" y="0" width="1200" height="460" fill="#3d2417"/>
+  <!-- noren curtain -->
+  <g>
+    <rect x="420" y="70" width="360" height="170" fill="#c0392b"/>
+    <rect x="420" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="470" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="520" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="570" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="620" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="670" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="720" y="220" width="30" height="60" fill="#c0392b"/>
+    <rect x="770" y="220" width="30" height="60" fill="#c0392b"/>
+    <text x="600" y="165" fill="#f4e8d8" font-size="52" text-anchor="middle" font-weight="bold">家系</text>
+  </g>
+  <!-- lantern -->
+  <g>
+    <ellipse cx="230" cy="180" rx="70" ry="90" fill="#e8562f"/>
+    <rect x="215" y="90" width="30" height="16" fill="#3d2417"/>
+    <rect x="215" y="264" width="30" height="16" fill="#3d2417"/>
+    <text x="230" y="195" fill="#f4e8d8" font-size="34" text-anchor="middle">麺</text>
+  </g>
+  <!-- windows -->
+  <rect x="960" y="120" width="200" height="180" rx="8" fill="#f4d9a8" opacity="0.85"/>
+  <!-- ground -->
+  <rect x="0" y="460" width="1200" height="215" fill="#241309"/>
+  <!-- ramen bowl -->
+  <g>
+    <ellipse cx="600" cy="560" rx="220" ry="46" fill="#1c1108"/>
+    <path d="M400 540 Q600 620 800 540 L780 560 Q600 630 420 560 Z" fill="#8a2f1e"/>
+    <ellipse cx="600" cy="540" rx="200" ry="40" fill="#c96a2e"/>
+    <ellipse cx="600" cy="540" rx="170" ry="30" fill="#e8a05a"/>
+    <!-- noodles -->
+    <path d="M470 535 q30 -20 60 0 t60 0 t60 0 t60 0" stroke="#f4e0b0" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <!-- chashu -->
+    <ellipse cx="540" cy="520" rx="42" ry="22" fill="#c9895a"/>
+    <ellipse cx="540" cy="520" rx="42" ry="22" fill="none" stroke="#7a4a2a" stroke-width="4"/>
+    <!-- egg half -->
+    <ellipse cx="670" cy="518" rx="26" ry="24" fill="#f4ead6"/>
+    <circle cx="670" cy="518" r="12" fill="#e8a940"/>
+    <!-- nori -->
+    <rect x="600" y="495" width="14" height="40" fill="#1c2a1c"/>
+    <rect x="620" y="500" width="14" height="35" fill="#1c2a1c"/>
+  </g>
+  <!-- steam -->
+  <g stroke="#f5efdd" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6">
+    <path d="M540 470 q14 -26 0 -52"/>
+    <path d="M600 460 q14 -26 0 -52"/>
+    <path d="M660 470 q14 -26 0 -52"/>
+  </g>
+  <text x="40" y="640" fill="#f4e8d8" font-size="26" opacity="0.9">イメージ</text>
+  <text x="1160" y="640" fill="#f4e8d8" font-size="26" text-anchor="end" opacity="0.7">登戸タイムズ</text>
+</svg>
